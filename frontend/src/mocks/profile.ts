@@ -1,0 +1,21 @@
+export const profile = {
+  id: 'u5',
+  name: 'Juan Farfán',
+  username: '@juan_f',
+  avatar: '🇵🇪',
+  team: 'Perú',
+  points: 110,
+  streak: 3,
+  bestStreak: 5,
+  predictions: 36,
+  correct: 22,
+  accuracy: 61,
+  badges: [
+    { id: 'b1', icon: '🎯', label: 'Primer Acierto', unlocked: true },
+    { id: 'b2', icon: '🔥', label: 'Racha de 3', unlocked: true },
+    { id: 'b3', icon: '⚡', label: 'Predictor Rápido', unlocked: true },
+    { id: 'b4', icon: '👑', label: 'Campeón de Sala', unlocked: false },
+    { id: 'b5', icon: '💎', label: 'Racha de 10', unlocked: false },
+    { id: 'b6', icon: '🏆', label: 'Campeón del Torneo', unlocked: false },
+  ],
+};
